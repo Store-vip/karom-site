@@ -7,6 +7,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="cinematic.css">
 </head>
 <body>
+  <div class="living-background" aria-hidden="true"><canvas id="atmosphere"></canvas><div class="light-beam beam-one"></div><div class="light-beam beam-two"></div><div class="scene-vignette"></div></div>
   <div class="ambient" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div><div class="scroll-progress" aria-hidden="true"></div><div class="pointer-glow" aria-hidden="true"></div>
   <header class="header wrap">
     <a class="logo" href="#home" aria-label="كروم الرئيسية"><span class="logo-symbol">K<span>.</span></span><span>كروم<small>KAROM</small></span></a>
@@ -49,7 +50,7 @@
   </main>
   <footer class="wrap"><a class="footer-logo" href="#home">KAROM<span>.</span></a><p>كود. محتوى. أثر.</p><small>© <span id="year">2026</span> كروم · جميع الحقوق محفوظة</small></footer>
   <p class="stats-note wrap">*عدد المتابعين حسب لقطة الحساب المرسلة، وليس إحصاءً مباشراً.</p>
-  <div class="toast" role="status" aria-live="polite"></div><script src="app.js"></script>
+  <div class="toast" role="status" aria-live="polite"></div><script src="atmosphere.js"></script><script src="app.js"></script>
 </body>
 </html>
 
