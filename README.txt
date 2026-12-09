@@ -7,10 +7,13 @@
 
 النشر على GitHub Pages:
 1. أنشئ مستودعاً عاماً باسم karom-site في حسابك.
-2. ارفع محتويات هذا المجلد، بما فيها .github و.nojekyll، على فرع main.
-3. من Settings > Pages اختر GitHub Actions كمصدر للنشر.
-4. شغّل Deploy KAROM to GitHub Pages من Actions إن لم يبدأ تلقائياً.
-5. رابط الموقع يظهر بعد نجاح مهمة النشر.
+2. ارفع محتويات هذا المجلد، بما فيها .nojekyll، على فرع main.
+3. من Settings > Pages اختر Deploy from a branch كمصدر للنشر.
+4. اختر main ومجلد / (root) ثم احفظ.
+5. رابط الموقع يظهر بعد نجاح النشر. التحديثات على main تُنشر تلقائياً.
+
+المستودع: https://github.com/Store-vip/karom-site
+الرابط: https://store-vip.github.io/karom-site/
 
 التعديل:
 النصوص والروابط: index.html
